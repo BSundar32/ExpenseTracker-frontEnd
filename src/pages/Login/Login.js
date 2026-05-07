@@ -22,7 +22,7 @@ export default function Login() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <div className="auth-brand">ExpenseIQ</div>
+        <div className="auth-brand">SK ExpenseIQ</div>
         <h2 className="auth-title">Welcome back</h2>
         <p className="auth-sub">Track your money, hit your goals.</p>
         {error && <div className="error-msg">{error}</div>}

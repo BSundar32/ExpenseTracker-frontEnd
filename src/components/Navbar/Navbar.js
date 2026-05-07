@@ -22,7 +22,7 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="container nav-inner">
-        <Link to="/" className="nav-logo">ExpenseIQ</Link>
+        <Link to="/" className="nav-logo">SK ExpenseIQ</Link>
         {user && (
           <div className="nav-links">
             <Link to="/" className={isActive('/')}>Dashboard</Link>
