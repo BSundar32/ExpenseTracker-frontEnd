@@ -1,0 +1,27 @@
+.chart-card { padding: 1.75rem; }
+.chart-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 1.25rem; }
+.report-month-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.month-select { padding: 0.4rem 0.75rem; border: 1.5px solid var(--border); border-radius: 6px; font-family: inherit; font-size: 0.85rem; color: var(--text); background: var(--bg); }
+
+.breakdown-stats { display: flex; gap: 1rem; }
+.bs-item { flex: 1; padding: 1rem 1.25rem; border-radius: 8px; }
+.bs-item span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; display: block; margin-bottom: 0.3rem; }
+.bs-item strong { font-family: 'Sora', sans-serif; font-size: 1.3rem; font-weight: 700; }
+.bs-item.income { background: var(--green-light); }
+.bs-item.income span { color: var(--green); }
+.bs-item.income strong { color: var(--green); }
+.bs-item.expense { background: var(--red-light); }
+.bs-item.expense span { color: var(--red); }
+.bs-item.expense strong { color: var(--red); }
+.bs-item.balance { background: var(--purple-light); }
+.bs-item.balance span { color: var(--purple); }
+.bs-item.balance strong { color: var(--purple); }
+
+.cat-breakdown-list { flex: 1; display: flex; flex-direction: column; gap: 0.65rem; min-width: 0; }
+.cat-row { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; }
+.cat-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.cat-name { min-width: 90px; font-weight: 500; }
+.cat-bar-bg { flex: 1; background: var(--border); border-radius: 20px; height: 7px; overflow: hidden; }
+.cat-bar-fill { height: 100%; border-radius: 20px; }
+.cat-pct { min-width: 35px; text-align: right; font-size: 0.78rem; color: var(--muted); }
+.cat-amt { min-width: 80px; text-align: right; font-weight: 700; color: var(--navy); font-size: 0.82rem; }

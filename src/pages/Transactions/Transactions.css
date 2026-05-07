@@ -1,0 +1,26 @@
+.tx-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.tx-form-card { padding: 1.75rem; margin-bottom: 1.5rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.filter-row { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+.filter-btn { padding: 0.38rem 1rem; border-radius: 20px; border: 1.5px solid var(--border); background: #fff; font-size: 0.82rem; font-weight: 600; color: var(--muted); transition: all 0.2s; }
+.filter-btn:hover { border-color: var(--purple); color: var(--purple); }
+.filter-btn.active { background: var(--purple); border-color: var(--purple); color: #fff; }
+.tx-count { margin-left: auto; font-size: 0.8rem; color: var(--muted); }
+
+.tx-table-wrap { overflow: hidden; overflow-x: auto; }
+.tx-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.tx-table th { background: var(--bg); padding: 0.85rem 1rem; text-align: left; font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid var(--border); }
+.tx-table td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); color: var(--text); vertical-align: middle; }
+.tx-table tr:last-child td { border-bottom: none; }
+.tx-table tr:hover td { background: #fafafa; }
+
+.td-date { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.td-desc { color: var(--muted); font-size: 0.85rem; }
+.td-amount { font-weight: 700; }
+.td-amount.income { color: var(--green); }
+.td-amount.expense { color: var(--red); }
+.cat-chip { background: var(--purple-light); color: var(--purple); padding: 0.18rem 0.6rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+
+.budget-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.budget-chip { background: var(--bg); color: var(--navy); padding: 0.28rem 0.8rem; border-radius: 20px; font-size: 0.78rem; font-weight: 600; border: 1px solid var(--border); }
